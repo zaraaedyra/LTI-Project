@@ -3,6 +3,7 @@
 import { Home, Store, MapPin, ArrowUpRight } from "lucide-react"
 import type { Place } from "@/lib/types"
 import { cn } from "@/lib/utils"
+import { ReportButton } from "./report-button"
 
 interface PlaceCardProps {
   place: Place
@@ -63,9 +64,12 @@ export function PlaceCard({ place, onClick, isSelected }: PlaceCardProps) {
 
         <div className="mt-4 flex items-center justify-between border-t border-slate-100 pt-3">
           <span className="text-xs font-medium text-slate-500">Lihat detail</span>
-          <span className="flex h-7 w-7 items-center justify-center rounded-full bg-blue-50 text-blue-600 transition-colors group-hover:bg-blue-600 group-hover:text-white">
-            <ArrowUpRight className="h-4 w-4" />
-          </span>
+          <div className="flex items-center gap-2">
+            <ReportButton variant="card" />
+            <span className="flex h-7 w-7 items-center justify-center rounded-full bg-blue-50 text-blue-600 transition-colors group-hover:bg-blue-600 group-hover:text-white">
+              <ArrowUpRight className="h-4 w-4" />
+            </span>
+          </div>
         </div>
       </div>
     </button>
