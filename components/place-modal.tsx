@@ -11,7 +11,6 @@ import {
 } from "lucide-react"
 import type { Place } from "@/lib/types"
 import { cn } from "@/lib/utils"
-import { ReportButton } from "./report-button"
 
 interface PlaceModalProps {
   place: Place
@@ -157,11 +156,6 @@ export function PlaceModal({ place, onClose }: PlaceModalProps) {
                   Kontak Belum Tersedia
                 </button>
               )}
-            </div>
-
-            {/* Report Button */}
-            <div className="mt-3">
-              <ReportButton variant="modal" />
             </div>
           </div>
         </div>
